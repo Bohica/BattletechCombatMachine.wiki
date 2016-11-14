@@ -8,7 +8,7 @@
 
 This project focuses on combat assisting tools for Battletech table top miniatures.  It automates and streamlines various parts of gameplay in an effort to assist in eliminating the minutia of calculating modifiers, executing weapons fire and damage generation, tracking heat, etc... all in an effort to speed up gameplay. 
 
-**Functionality to support:**
+## Major Functionality to Support:
 * [Player Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/PLAYER-MANAGEMENT)  
  * [Pilots] (https://github.com/Bohica/BattletechCombatMachine/wiki/PILOTS)  
  * [Units] (https://github.com/Bohica/BattletechCombatMachine/wiki/UNITS)  
