@@ -10,12 +10,14 @@ A game consists of a series of turns. During each turn, all Units on the map hav
 
 <b>Functionality to support</b> (expanded design details for each below):
 
+Player support
 * Player Managemnt
 * Pilots
 * Units
 * Team Management
 * Missions
 
+Turns
 1. Initiative Phase
 2. Movement Phase (Ground)
 3. Movement Phase (Aerospace)
