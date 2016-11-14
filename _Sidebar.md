@@ -6,7 +6,7 @@
 * [Game Play] (https://github.com/Bohica/BattletechCombatMachine/wiki/GAME-PLAY)  
 ** [Initiative Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/INITIATIVE-PHASE)  
 ** [Movement Phase (Ground)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(GROUND))  
-** [Movement Phase (Aerospace)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(AEROSPACE))  
+** [Movement Phase (Aero)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(AEROSPACE))  
 ** [Weapon Attack Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/WEAPON-ATTACK-PHASE)  
 ** [Physical Attack Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/PHYSICAL-ATTACK-PHASE)  
 ** [Heat Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/HEAT-PHASE)  
