@@ -22,9 +22,7 @@ This project focuses on combat assisting tools for Battletech table top miniatur
 * [Classic Battletech - Tactical Operations] (https://drive.google.com/file/d/0B9kh9WiRSCgVT3J2bHZCMFg3c1U/view)  
 * [Classic Battletech - Tech Manual] (https://drive.google.com/file/d/0B9kh9WiRSCgVM3FRd25ndXQtTDg/view)   
 * [Battletech - Strategic Operations] (https://drive.google.com/file/d/0B9kh9WiRSCgVVG9CSnB5ODZFZjQ/view)   
-   
 * [Frontline Battletech - Custom Unit Tracking] (https://drive.google.com/file/d/0B9kh9WiRSCgVWE5xMkdwR2xkT00/view)  
-
 * [3025 RS Mechs] (https://drive.google.com/file/d/0B9kh9WiRSCgVbm4xXzNhc2gxakU/view)  
 * [3050 RS Mechs] (https://drive.google.com/file/d/0B9kh9WiRSCgVUzZGS3I5Q251bnM/view)
 * [3055-3058 RS Mechs] (https://drive.google.com/file/d/0B9kh9WiRSCgVNGhxZm9SbkVEYUk/view)    
