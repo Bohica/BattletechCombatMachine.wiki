@@ -14,7 +14,7 @@
     * [Weapon Attack] (https://github.com/Bohica/BattletechCombatMachine/wiki/WEAPON-ATTACK-PHASE)  
     * [Physical Attack] (https://github.com/Bohica/BattletechCombatMachine/wiki/PHYSICAL-ATTACK-PHASE)  
  * [End Phase](https://github.com/Bohica/BattletechCombatMachine/wiki/END-PHASE)  
-   * [Heat] (https://github.com/Bohica/BattletechCombatMachine/wiki/HEAT-PHASE)  
-   * [Shutdown] (https://github.com/Bohica/BattletechCombatMachine/wiki/SHUTDOWN)  
-   * [Cooling Down] (https://github.com/Bohica/BattletechCombatMachine/wiki/COOLING-DOWN)  
+    * [Heat] (https://github.com/Bohica/BattletechCombatMachine/wiki/HEAT-PHASE)  
+    * [Shutdown] (https://github.com/Bohica/BattletechCombatMachine/wiki/SHUTDOWN)  
+    * [Cooling Down] (https://github.com/Bohica/BattletechCombatMachine/wiki/COOLING-DOWN)  
 
