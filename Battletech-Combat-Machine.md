@@ -16,6 +16,7 @@ A game consists of a series of turns. During each turn, all Units on the map hav
 * Missions
 
 **Turns**
+
 1. Initiative Phase
 2. Movement Phase (Ground)
 3. Movement Phase (Aerospace)
