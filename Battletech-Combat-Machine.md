@@ -17,10 +17,10 @@ A game consists of a series of turns. During each turn, all Units on the map hav
 
 **Turns**
 
-1. Initiative Phase
-2. Movement Phase (Ground)
-3. Movement Phase (Aerospace)
-4. Weapon Attack Phase
-5. Physical Attack Phase
-6. Heat Phase
+1. [Initiative Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/INITIATIVE-PHASE)
+2. [Movement Phase (Ground)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(GROUND))
+3. [Movement Phase (Aerospace)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(AEROSPACE))
+4. [Weapon Attack Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/WEAPON-ATTACK-PHASE)
+5. [Physical Attack Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/PHYSICAL-ATTACK-PHASE)
+6. [Heat Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/HEAT-PHASE)
 7. [End Phase](https://github.com/Bohica/BattletechCombatMachine/wiki/END-PHASE)
