@@ -1,4 +1,5 @@
-### PLAYER MANAGEMENT - NYD
+NYD
+
 Each participant in a match will have several units to manage.
 
 1. Register an account for use in tracking a variety of information
