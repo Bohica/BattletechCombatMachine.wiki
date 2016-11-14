@@ -14,5 +14,5 @@ This project focuses on combat assisting tools for Battletech table top miniatur
  * [Units] (https://github.com/Bohica/BattletechCombatMachine/wiki/UNITS)  
 * [Campaigns] (https://github.com/Bohica/BattletechCombatMachine/wiki/CAMPAIGNS)  
  * [Missions] (https://github.com/Bohica/BattletechCombatMachine/wiki/MISSIONS)  
-  * [Team Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/TEAM-MANAGEMENT)  
+   * [Team Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/TEAM-MANAGEMENT)  
 * [Game Play] (https://github.com/Bohica/BattletechCombatMachine/wiki/GAME-PLAY)  
