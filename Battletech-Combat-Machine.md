@@ -23,4 +23,4 @@ A game consists of a series of turns. During each turn, all Units on the map hav
 4. Weapon Attack Phase
 5. Physical Attack Phase
 6. Heat Phase
-7. End Phase
+7. [End Phase](https://github.com/Bohica/BattletechCombatMachine/wiki/END-PHASE)
