@@ -16,3 +16,11 @@ This project focuses on combat assisting tools for Battletech table top miniatur
  * [Missions] (https://github.com/Bohica/BattletechCombatMachine/wiki/MISSIONS)  
    * [Team Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/TEAM-MANAGEMENT)  
 * [Game Play] (https://github.com/Bohica/BattletechCombatMachine/wiki/GAME-PLAY)  
+
+## Game References  
+* [Classic Battletech - Total Warfare] (https://drive.google.com/file/d/0B9kh9WiRSCgVc0NSU0dscDRPRUk/view)  
+* [Battletech - Strategic Operations] (https://drive.google.com/file/d/0B9kh9WiRSCgVVG9CSnB5ODZFZjQ/view)  
+* [Classic Battletech - Tactical Operations] (https://drive.google.com/file/d/0B9kh9WiRSCgVT3J2bHZCMFg3c1U/view)  
+* [Classic Battletech - Tech Manual] (https://drive.google.com/file/d/0B9kh9WiRSCgVM3FRd25ndXQtTDg/view)  
+
+**Note:** These aren't added to GitHub because most of the file sizes are too large.  
