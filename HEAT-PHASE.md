@@ -17,4 +17,7 @@ The maximum heat level of 4 appears on the heat scale as an S, which represents 
 ### COOLING DOWN
 Heat levels decrease during the end phase only as follows: A shut down Element is automatically reduced to zero heat and restarts. An Element that does not make a weapon attack is reduced to zero heat. An Element that enters depth 1 or deeper water may reduce its heat level by 1 providing that it does not overheat. Otherwise, each time an Element overheats, its heat level increases. Outside of water, if it makes an attack but chooses not to overheat, its heat level remains the same.  
 
+
+
+
 1.
