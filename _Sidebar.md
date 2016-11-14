@@ -7,14 +7,13 @@
    * [Team Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/TEAM-MANAGEMENT)  
 * [Game Play] (https://github.com/Bohica/BattletechCombatMachine/wiki/GAME-PLAY)  
  * [Initiative Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/INITIATIVE-PHASE)  
- * Movement Phase
+ * [Movement Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE)  
     * [Movement (Ground)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(GROUND))  
     * [Movement (Aero)] (https://github.com/Bohica/BattletechCombatMachine/wiki/MOVEMENT-PHASE-(AEROSPACE))  
- * Combat Phase
+ * [Combat Phase] (https://github.com/Bohica/BattletechCombatMachine/wiki/COMBAT-PHASE)  
     * [Weapon Attack] (https://github.com/Bohica/BattletechCombatMachine/wiki/WEAPON-ATTACK-PHASE)  
     * [Physical Attack] (https://github.com/Bohica/BattletechCombatMachine/wiki/PHYSICAL-ATTACK-PHASE)  
  * [End Phase](https://github.com/Bohica/BattletechCombatMachine/wiki/END-PHASE)  
     * [Heat] (https://github.com/Bohica/BattletechCombatMachine/wiki/HEAT-PHASE)  
     * [Shutdown] (https://github.com/Bohica/BattletechCombatMachine/wiki/SHUTDOWN)  
     * [Cooling Down] (https://github.com/Bohica/BattletechCombatMachine/wiki/COOLING-DOWN)  
-
