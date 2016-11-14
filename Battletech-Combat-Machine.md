@@ -4,10 +4,6 @@
 
 This project focuses on combat assisting tools for Battletech table top miniatures.  It automates and streamlines various parts of gameplay in an effort to assist in eliminating the minutia of calculating modifiers, executing weapons fire and damage generation, tracking heat, etc... all in an effort to speed up gameplay. 
 
-A game consists of a series of turns. During each turn, all Units on the map have an opportunity to move and  fire their weapons or make physical attacks. Each turn consists of several smaller segments of time, called phases. During each phase, players may take one type of action, such as movement or combat. The players execute the phases in a given order. Specific actions, movement, effects of damage and so on are fully explained in separate sections later in these rules.
-
-**Functionality to support** (expanded design details for each below):
-
 **Player support**
 * [Player Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/PLAYER-MANAGEMENT)
 * [Pilots] (https://github.com/Bohica/BattletechCombatMachine/wiki/PILOTS)
