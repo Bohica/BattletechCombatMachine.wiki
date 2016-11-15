@@ -4,7 +4,7 @@ Players adjust their units’ heat scales for units that track heat, to reflect 
 
 ProtoMechs, infantry, and Combat and Support Vehicles do not keep track of heat. See Heat, **p.158**, for specific rules regarding such units during this phase.  
 
-### Heat Points p.158  
+#### Heat Points p.158  
 Players track a  ́Mech’s internal heat by the number of heat points it builds up. The greater the number of heat points, the greater the ’Mech’s internal heat. The player keeps track of his ’Mech’s heat points using the column of boxes on the ’Mech record sheet labeled Heat Scale. The Heat Scale records heat levels from 0 to 30 heat points. The Heat Overflow box is used to track heat levels above 30. As the ’Mech’s internal heat reaches various levels on the Heat Scale, the ’Mech suffers the adverse effects listed for those levels.  
 
 #### BUILDING UP HEAT  
