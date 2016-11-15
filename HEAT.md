@@ -27,13 +27,17 @@ All such outside heat sources—meaning any heat that does not come from a unit�
 
 > For example, during a Weapon Attack Phase, ’Mech A is struck with an Inner Sphere Plasma Rifle (see Weapons and Equipment Table, p. 303), as well as an SRM-6 loaded with inferno submunitions (see Infernos, p. 141). After rolling the heat generation for the Plasma Rifle (8 heat points) and rolling on the Cluster Hits Table for the amount of infernos that struck the target (a 9, resulting in 5 missiles hitting the target),  ́Mech A’s controlling player tallies the heat generated: 8 for the Plasma Rifle + 10 for the infernos (2 heat points per missile x 5) = 18. However, such outside heat sources can only inflict a total of 15 heat points in a turn, and so 3 points are wasted. After the controlling player determines the heat for ’Mech A’s movement and weapons fire, he adds the two numbers together.  
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/41791660@N05/30874149862/in/dateposted-public/" title="Heat Point Table"><img src="https://c7.staticflickr.com/6/5517/30874149862_d2b4c4057f.jpg" width="321" height="431" alt="Heat Point Table"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
 #### RECORDING HEAT BUILD-UP  
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/41791660@N05/30874149862/in/dateposted-public/" title="Heat Point Table"><img src="https://c7.staticflickr.com/6/5517/30874149862_d2b4c4057f.jpg" width="321" height="431" alt="Heat Point Table"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>  
+
 During the Heat Phase of every turn, each player adds up the heat points built up by his ’Mech, as well as any heat from outside sources (see Outside Heat Sources above). He then subtracts the heat dissipated by heat sinks and any additional dissipation if his ’Mech occupies a water hex. The result may be positive or negative. Add this number to the current level of heat shown on the Heat Scale. If the result is negative, adjust the Heat Scale downward; if the result is positive, adjust it upward. The Heat Scale cannot drop below 0. We suggest that players mark the Heat Scale with a pencil, because the heat level will rise and fall many times during the game.
 Extremely High Heat: Heat higher than 30 causes a  ́Mech’s power plant to shut down, but has no additional effect. Restarting the  ́Mech takes longer, however, because the heat level must drop below 30 before the ’Mech’s reactor can function. Mark any heat generated beyond 30 in the Heat Overflow box on the record sheet. If the record sheet has no Heat Overflow box, write the extra heat points at the top of the Heat Scale. When dissipating heat, the heat overflow must be dissipated before a player can reduce the Heat Scale below 30.  
 
 ### EFFECTS OF HEAT  
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/41791660@N05/30956854256/in/dateposted-public/" title="Heat Scale"><img src="https://c1.staticflickr.com/6/5709/30956854256_561e9f1330.jpg" width="355" height="500" alt="Heat Scale"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>  
+
 Excessive heat causes a ’Mech to function less efficiently. It moves more slowly, fires less accurately and may shut down or even explode. Some of these effects are permanent; others disappear when the ’Mech cools.
 The ’Mech suffers the effects listed below after players have adjusted the heat level for the turn as described in Recording Heat Build-up.  
 
