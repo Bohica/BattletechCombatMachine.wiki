@@ -30,7 +30,7 @@ All such outside heat sourcesâ€”meaning any heat that does not come from a unitâ
 ![Heat Point Table](https://flic.kr/p/P3f67E)
 
 
-
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/41791660@N05/30874149862/in/dateposted-public/" title="Heat Point Table"><img src="https://c7.staticflickr.com/6/5517/30874149862_d2b4c4057f.jpg" width="321" height="431" alt="Heat Point Table"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 
 
