@@ -86,9 +86,15 @@
     * Possible Dissipation from Heat Sinks + Water Heat Reduction = Heat Dissipated
 
 **Calculating Heat per turn**
-* Current Heat + Heat Build Up - Heat Dissipation = New Heat Level at phases end
+* **Current Heat + Heat Build Up - Heat Dissipation = New Heat Level at phases end**
+* Display the calculation with variables to determine the new heat level
+* Display a log list so that the user can see how their heat has changed from turn to turn
+  * The turn by turn calculations
+  * Include the list of Heat Effects for the turn
 
-
+**Effects of Heat Level**
+* Display a list of current Heat Effects on the Unit.
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/41791660@N05/30956854256/in/dateposted-public/" title="Heat Scale"><img src="https://c1.staticflickr.com/6/5709/30956854256_561e9f1330.jpg" width="355" height="500" alt="Heat Scale"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>  
 
 
 
