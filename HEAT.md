@@ -1,9 +1,92 @@
 ## 1 Requirements:
 
+**Determining a Units Heat Scale - setup pre-mission**
+* Dropdown for number Heat Sinks
+  * Can select from a dropdown list
+  * Can type in the number
+* Checkbox to set the type of heat sink
+  * Unchecked equals Single (1)
+  * Checked equals Double (2)
+* Checkbox to denote if measurements are entered in hexes or inches
 
+**Exclusions**
+* Units types that do not track heat
+  * ProtoMechs
+  * Infantry
+  * Combat and Support Vehicles
+* ICE-Powered Industrial Mechs generate no heat from movement
 
+**Heat Tracking during a mission**
+* Heat is tracked using a **Heat Scale**
+  * The scale can range from 0-30
+  * Each unit will have a varying maximum on the **Heat Scale** not to exceed 30
+  * Round checkboxes that can be checked or unchecked by the user and functions initiated by the user.
+  * Textbox to denote the number of disabled heat sinks
+    * Default to 0
+    * Should not exceed the number of heatsinks setup for the unit
+    * Changing this number will disable the number of heat sinks affected 
+  * Textbox to denote the number of destroyed heat sinks
+    * Default to 0
+    * Should not exceed the number of heatsinks setup for the unit
+    * Changing this number will disable the number of heat sinks affected 
+* Heat that exceeds the **Heat Scale (30)** is tracked using the **Heat Overflow Box**
+  * The overflow ranges from 0-50
+  * Square checkboxes that can be checked or unchecked by the user and functions initiated by the user.
 
+**Heat Build UP**
+* Movement
+  * Dropdown to select the type of movement
+    * Walking
+    * Running
+    * Jumping
+  * Textbox to denote the distance moved
+  * Jumping
+    * any jump adds a minimum of 3 heat
+    * +1 Heat added per MP (Movement Point)
+    * 3 + (MP-3) = +Heat added for jumping
+  * Walking equals +1 heat
+  * Running equals +2 heat
+* Attempting to Stand Heat
+  * Textbox for number of attempts to stand
+    * default to 0
+    * Number of attempts to stand * 1 = +Heat from attempts to stand
+* Engine Hits Heat
+  * Checkbox for 1 engine hit
+  * Checkbox for 2 engine hits
+  * Engine hit heat increase
+    * heat is applied each turn
+    * +5 heat for each checked box to a maximum of +10 heat
+* Weapon Heat
+  * Each weapon has a different heat value to add in if used that turn
+  * Textbox to enter the total heat from all weapons fired by the unit in that turn.
+* Outside Heat
+  * Heat from outside sources cannot exceed +15 per turn.
+  * Textbox for heat from Environmental conditions to add
+  * Textbox for heat from weapon attacks against the unit
+  * Calculating outside heat
+    * Environmental Heat + Weapon Attacks Against Heat = Extra Heat from Outside Sources
+    * IF Extra Heat from Outside Sources is <= 15  THEN use Extra Heat from Outside Sources ELSE use +15
 
+**Heat Dissipation**
+* Water Heat Reduction
+  * Checkbox if the unit is in water, checked equals yes
+  * Textbox to denote the measured depth of water
+  * Textbox to denote how many heat sinks are submerged
+    * Don't forget to make sure submerged heat sinks are not disabled or destroyed
+  * In Water heat reduction
+    * Submerged heat sink reduction is doubled
+    * 6 is the maximum benefit from water heat reduction
+    * Calculating extra heat reduction from water
+      * ((Submerged operational heat sinks * heat sinks type) * 2) * -1 = -Extra heat reduction from water
+      * IF Extra heat reduction from water is <= 6  THEN use -Extra heat reduction from water ELSE use -6
+* Heat Sink Dissipation
+  * Each turn a unit will decrease its heat but the number of enabled and working heat sinks
+    * Setup Heat Sinks - Destroyed Heat Sinks - Disabled Heat Sinks = Available Heat Sinks
+    * Available Heat Sinks * Double/Single Checkbox = Possible Dissipation from Heat Sinks
+    * Possible Dissipation from Heat Sinks + Water Heat Reduction = Heat Dissipated
+
+**Calculating Heat per turn**
+* Current Heat + Heat Build Up - Heat Dissipation = New Heat Level at phases end
 
 
 
@@ -63,7 +146,7 @@ This effect is not cumulative with any previous heat-caused loss of movement poi
 
 When heat build-up drops below the point at which these effects occur, the ’Mech regains 1 Walking MP, though previous applicable losses remain in force. For example, if the heat falls below 10 on the Heat Scale but remains at or above 5, the  ́Mech continues to suffer 1 MP until the heat drops below 5.  
 
-**2.4.2 Jumping:** Reductions in Walking MP from heat build-up do not a ect a ’Mech’s Jumping MP.  
+**2.4.2 Jumping:** Reductions in Walking MP from heat build-up do not affect a ’Mech’s Jumping MP.  
 
 #### 2.4.3 WEAPON ATTACKS  
 At 8, 13, 17 and 24 heat points, add the number indicated to the ’Mech’s base to-hit number for weapon attacks. For example, at 8 heat points, add 1 to all base to-hit numbers for as long as the heat remains at or above 8. As with movement, these effects are not cumulative, and disappear when heat build-up is reduced.  
