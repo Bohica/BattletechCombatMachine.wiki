@@ -2,7 +2,13 @@
 **BattleTech** is a wargaming and science fiction franchise launched by FASA Corporation in 1984, acquired by WizKids in 2000, and owned since 2003 by Topps. The series began with FASA's debut of the board game BattleTech (originally named BattleDroids) by Jordan Weisman and L. Ross Babcock III and has since grown to include numerous expansions to the original game, several computer and video games, a collectible card game, a series of more than 100 novels, an animated television series and more.
 
 ## System Design  
-This project focuses on combat assisting tools for Battletech table top miniatures.  It automates and streamlines various parts of gameplay in an effort to assist in eliminating the minutia of calculating modifiers, executing weapons fire and damage generation, tracking heat, etc... all in an effort to speed up gameplay. 
+This project focuses on combat assisting tools for Battletech table top miniatures.  It automates and streamlines various parts of gameplay in an effort to assist in eliminating the minutia of calculating modifiers, executing weapons fire and damage generation, tracking heat, etc... all in an effort to speed up gameplay. The project will consist of several elements of different information and data tracking providing the player with various level of information and not overloading the player with just a stack of digital record sheets.  The overall structure of the design will have the following elements.  
+**MISSION / FORCE CREATION**
+This level will allow the player to build their force by selecting the individual units and placing them into Lances (or stars), and assign pilots to those units.  This will also be where mission specific information such as map weather and conditions would be included. 
+
+**Force Overview** This section is designed to show the various lances that have been created and show a quick stats of each unit for player reference.  Each game phase would have different unit actions available, allowing this to be the general section for players to manage their forces for each different phase of a turn.
+
+**Unit Overview** This would be the digital version of a record sheet for each individual unit showing all the information that is represented with a Classic Battletech record sheet, with the addition of being able to enable unit specific actions such as turning on ECM, turning on/off Heat Sinks, Engaging MASC, ect.
 
 ## Major Functionality to Support:  
 * [Player Management] (https://github.com/Bohica/BattletechCombatMachine/wiki/PLAYER-MANAGEMENT)  
